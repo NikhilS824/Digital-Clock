@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A responsive digital clock and New Year countdown timer built with HTML, CSS, and JavaScript.">
+    <title>Digital Clock & Countdown</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container">
+        <p class="eyebrow">LIVE LOCAL TIME</p>
+        <h1>Digital Clock</h1>
+        <div class="clock" id="clock" aria-live="off">00:00:00</div>
+        <p class="date" id="date">Loading date...</p>
+
+        <section class="countdown-section" aria-labelledby="countdown-title">
+            <h2 id="countdown-title">Countdown to New Year</h2>
+            <div class="countdown" id="countdown" aria-live="off">
+                <div class="time-unit"><span id="days">00</span><small>Days</small></div>
+                <div class="time-unit"><span id="hours">00</span><small>Hours</small></div>
+                <div class="time-unit"><span id="minutes">00</span><small>Minutes</small></div>
+                <div class="time-unit"><span id="seconds">00</span><small>Seconds</small></div>
+            </div>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
